@@ -1,0 +1,35 @@
+INSERT INTO tbl_cards
+(id, name, hp, type_id, stage_id, info, attack, damage, weak, resistance, retreat, cardNumberInCollection, collection_id)
+VALUES
+(61,'Seel',80,3,1,'Sea Lion Pokemon','Headbutt','30','Lightning x2',NULL,'1 Colorless','086/151',1),
+(62,'Dewgong',140,3,2,'Sea Lion Pokemon','Aurora Beam','100','Lightning x2',NULL,'2 Colorless','087/151',1),
+(63,'Grimer',80,7,1,'Sludge Pokemon','Sludge Toss','30','Fighting x2',NULL,'2 Colorless','088/151',1),
+(64,'Muk',150,7,2,'Sludge Pokemon','Toxic Slam','120','Fighting x2',NULL,'3 Colorless','089/151',1),
+(65,'Shellder',70,3,1,'Bivalve Pokemon','Shell Press','20','Lightning x2',NULL,'1 Colorless','090/151',1),
+(66,'Cloyster',130,3,2,'Bivalve Pokemon','Ice Shard','100','Lightning x2',NULL,'2 Colorless','091/151',1),
+(67,'Gastly',60,5,1,'Gas Pokemon','Spooky Shot','20','Darkness x2','Fighting -30','0','092/151',1),
+(68,'Haunter',90,5,2,'Gas Pokemon','Nightmare','60','Darkness x2','Fighting -30','1 Colorless','093/151',1),
+(69,'Gengar',170,5,3,'Shadow Pokemon','Dark Corridor','150','Darkness x2','Fighting -30','2 Colorless','094/151',1),
+(70,'Onix',110,6,1,'Rock Snake Pokemon','Rock Throw','50','Grass x2',NULL,'3 Colorless','095/151',1),
+
+(71,'Drowzee',80,5,1,'Hypnosis Pokemon','Psy Bolt','30','Darkness x2',NULL,'1 Colorless','096/151',1),
+(72,'Hypno',140,5,2,'Hypnosis Pokemon','Mind Shock','110','Darkness x2',NULL,'2 Colorless','097/151',1),
+(73,'Krabby',70,3,1,'River Crab Pokemon','Vice Grip','20','Lightning x2',NULL,'1 Colorless','098/151',1),
+(74,'Kingler',140,3,2,'Pincer Pokemon','Big Claw','120','Lightning x2',NULL,'3 Colorless','099/151',1),
+(75,'Voltorb',70,4,1,'Ball Pokemon','Rolling Attack','20','Fighting x2',NULL,'1 Colorless','100/151',1),
+(76,'Electrode',130,4,2,'Ball Pokemon','Electric Ball','100','Fighting x2',NULL,'1 Colorless','101/151',1),
+(77,'Exeggcute',70,1,1,'Egg Pokemon','Seed Bomb','20','Fire x2',NULL,'1 Colorless','102/151',1),
+(78,'Exeggutor',150,1,2,'Coconut Pokemon','Tropical Hammer','130','Fire x2',NULL,'3 Colorless','103/151',1),
+(79,'Cubone',80,6,1,'Lonely Pokemon','Bone Smash','30','Grass x2',NULL,'1 Colorless','104/151',1),
+(80,'Marowak',140,6,2,'Bone Keeper Pokemon','Bone Club','120','Grass x2',NULL,'2 Colorless','105/151',1),
+
+(81,'Hitmonlee',120,6,1,'Kicking Pokemon','High Jump Kick','90','Psychic x2',NULL,'1 Colorless','106/151',1),
+(82,'Hitmonchan',120,6,1,'Punching Pokemon','Mach Punch','90','Psychic x2',NULL,'1 Colorless','107/151',1),
+(83,'Lickitung',110,10,1,'Licking Pokemon','Tongue Whip','40','Fighting x2',NULL,'2 Colorless','108/151',1),
+(84,'Koffing',80,7,1,'Poison Gas Pokemon','Poison Gas','30','Fighting x2',NULL,'2 Colorless','109/151',1),
+(85,'Weezing',140,7,2,'Poison Gas Pokemon','Smog Burst','120','Fighting x2',NULL,'3 Colorless','110/151',1),
+(86,'Rhyhorn',100,6,1,'Spikes Pokemon','Horn Attack','40','Grass x2',NULL,'3 Colorless','111/151',1),
+(87,'Rhydon',170,6,2,'Drill Pokemon','Megahorn','140','Grass x2',NULL,'4 Colorless','112/151',1),
+(88,'Chansey',130,10,1,'Egg Pokemon','Gentle Slap','50','Fighting x2',NULL,'3 Colorless','113/151',1),
+(89,'Tangela',90,1,1,'Vine Pokemon','Bind Down','30','Fire x2',NULL,'2 Colorless','114/151',1),
+(90,'Kangaskhan',150,10,1,'Parent Pokemon','Mega Punch','110','Fighting x2',NULL,'3 Colorless','115/151',1);

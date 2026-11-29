@@ -1,0 +1,41 @@
+action:
+create a script to create a table in MariaDBsql
+
+context:
+- The first table is a table to save a pokemon tcg card
+- the second table is a table to save collections set
+ - tableCollectionIdonnect tables with a foreign key
+
+information:
+First table: tbl_cards
+- id
+- hp
+- name
+- type
+- stage
+- info
+- attack
+- damage
+- weak
+- resistance
+- retreat
+- cardNumberInCollection
+- fk: tableCollectionId
+
+Second Table: tbl_collections
+- id
+- collectionSetName
+- release date
+- totalCardsInCollection
+
+
+create other tables and link to tbl_cards
+- create a table to separate type
+- create a table to separate stage
+
+create an initial seed to all tables, with tcg pokemon cards, generate inserts scripts. Generate 30 insert records to table tbl_cards.
+
+#criando uma view de consulta
+Traga todas as informações da tbl_cards substituindo pelos nomes das chaves estrangeiras. Salve isso em uma view vw_cards_details para MariaDB
+
+dada a view vw_cards_details, faça um select mas não faça select *, faça chamando campo por campo
